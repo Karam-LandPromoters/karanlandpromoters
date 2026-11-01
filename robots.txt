@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karamlandpromoters.in/sitemap.xml

@@ -1,0 +1,641 @@
+warning: in the working copy of 'assets/logo.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/main.js', LF will be replaced by CRLF the next time Git touches it
+about.html:6: trailing whitespace.
+[32m+[m[32m  <meta name="description" content="Learn about Karam Land Promoters, its land promotion work, and its solar, wind, and farmhouse development services in Tamil Nadu." />[m[41m[m
+about.html:7: trailing whitespace.
+[32m+[m[32m  <title>About Us | Karam Land Promoters</title>[m[41m[m
+about.html:8: trailing whitespace.
+[32m+[m[32m  <link rel="canonical" href="https://karamlandpromoters.in/about.html" />[m[41m[m
+about.html:11: trailing whitespace.
+[32m+[m[32m  <meta property="og:url" content="https://karamlandpromoters.in/about.html" />[m[41m[m
+about.html:14: trailing whitespace.
+[32m+[m[32m  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+about.html:18: trailing whitespace.
+[32m+[m[32m  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+about.html:25: trailing whitespace.
+[32m+[m[32m<body class="about-page">[m[41m[m
+about.html:32: trailing whitespace.
+[32m+[m[32m          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>[m[41m[m
+about.html:38: trailing whitespace.
+[32m+[m[32m        <a href="about.html" class="active" aria-current="page">About Us</a>[m[41m[m
+about.html:40: trailing whitespace.
+[32m+[m[32m        <a href="services.html">Services</a>[m[41m[m
+about.html:41: trailing whitespace.
+[32m+[m[32m        <a href="index.html#process">Our Process</a>[m[41m[m
+about.html:42: trailing whitespace.
+[32m+[m[32m        <a href="contact.html">Contact Us</a>[m[41m[m
+about.html:43: trailing whitespace.
+[32m+[m[32m        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>[m[41m[m
+about.html:108: trailing whitespace.
+[32m+[m[41m[m
+about.html:109: trailing whitespace.
+[32m+[m[32m    <section class="section about-expertise">[m[41m[m
+about.html:110: trailing whitespace.
+[32m+[m[32m      <div class="container">[m[41m[m
+about.html:111: trailing whitespace.
+[32m+[m[32m        <header class="section-head">[m[41m[m
+about.html:112: trailing whitespace.
+[32m+[m[32m          <p class="eyebrow">Our expertise</p>[m[41m[m
+about.html:113: trailing whitespace.
+[32m+[m[32m          <h2>Land and development work, coordinated with care</h2>[m[41m[m
+about.html:114: trailing whitespace.
+[32m+[m[32m        </header>[m[41m[m
+about.html:115: trailing whitespace.
+[32m+[m[32m        <div class="values-grid">[m[41m[m
+about.html:116: trailing whitespace.
+[32m+[m[32m          <article class="value-item">[m[41m[m
+about.html:117: trailing whitespace.
+[32m+[m[32m            <h3>Land promotion</h3>[m[41m[m
+about.html:118: trailing whitespace.
+[32m+[m[32m            <p>Land identification, aggregation, documentation support, and handover.</p>[m[41m[m
+about.html:119: trailing whitespace.
+[32m+[m[32m          </article>[m[41m[m
+about.html:120: trailing whitespace.
+[32m+[m[32m          <article class="value-item">[m[41m[m
+about.html:121: trailing whitespace.
+[32m+[m[32m            <h3>Solar energy</h3>[m[41m[m
+about.html:122: trailing whitespace.
+[32m+[m[32m            <p>Solar site layout, grid support, EPC coordination, and on-site development.</p>[m[41m[m
+about.html:123: trailing whitespace.
+[32m+[m[32m          </article>[m[41m[m
+about.html:124: trailing whitespace.
+[32m+[m[32m          <article class="value-item">[m[41m[m
+about.html:125: trailing whitespace.
+[32m+[m[32m            <h3>Wind energy</h3>[m[41m[m
+about.html:126: trailing whitespace.
+[32m+[m[32m            <p>Wind-suitable land, access planning, clearance support, and project coordination.</p>[m[41m[m
+about.html:127: trailing whitespace.
+[32m+[m[32m          </article>[m[41m[m
+about.html:128: trailing whitespace.
+[32m+[m[32m          <article class="value-item">[m[41m[m
+about.html:129: trailing whitespace.
+[32m+[m[32m            <h3>Farmhouse estates</h3>[m[41m[m
+about.html:130: trailing whitespace.
+[32m+[m[32m            <p>Farmhouse land, layout planning, infrastructure work, and plot handover.</p>[m[41m[m
+about.html:131: trailing whitespace.
+[32m+[m[32m          </article>[m[41m[m
+about.html:132: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+about.html:133: trailing whitespace.
+[32m+[m[32m      </div>[m[41m[m
+about.html:134: trailing whitespace.
+[32m+[m[32m    </section>[m[41m[m
+about.html:135: trailing whitespace.
+[32m+[m[41m[m
+about.html:136: trailing whitespace.
+[32m+[m[32m    <section class="section trust-band">[m[41m[m
+about.html:137: trailing whitespace.
+[32m+[m[32m      <div class="container trust-inner">[m[41m[m
+about.html:138: trailing whitespace.
+[32m+[m[32m        <div>[m[41m[m
+about.html:139: trailing whitespace.
+[32m+[m[32m          <p class="eyebrow">Why choose us</p>[m[41m[m
+about.html:140: trailing whitespace.
+[32m+[m[32m          <h2>Grounded in local knowledge and clear communication</h2>[m[41m[m
+about.html:141: trailing whitespace.
+[32m+[m[32m          <p>We work with landowners, investors, and EPC partners, with a focus on documentation, coordination, and on-ground follow-through.</p>[m[41m[m
+about.html:142: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+about.html:143: trailing whitespace.
+[32m+[m[32m        <ul class="trust-list">[m[41m[m
+about.html:144: trailing whitespace.
+[32m+[m[32m          <li>Legal clarity and title verification support</li>[m[41m[m
+about.html:145: trailing whitespace.
+[32m+[m[32m          <li>Investor and EPC partner coordination</li>[m[41m[m
+about.html:146: trailing whitespace.
+[32m+[m[32m          <li>On-ground site management</li>[m[41m[m
+about.html:147: trailing whitespace.
+[32m+[m[32m          <li>Local expertise in the Arakkonam region</li>[m[41m[m
+about.html:148: trailing whitespace.
+[32m+[m[32m        </ul>[m[41m[m
+about.html:149: trailing whitespace.
+[32m+[m[32m      </div>[m[41m[m
+about.html:150: trailing whitespace.
+[32m+[m[32m    </section>[m[41m[m
+about.html:151: trailing whitespace.
+[32m+[m[41m[m
+about.html:152: trailing whitespace.
+[32m+[m[32m    <section class="section cta-strip">[m[41m[m
+about.html:153: trailing whitespace.
+[32m+[m[32m      <div class="container cta-inner">[m[41m[m
+about.html:154: trailing whitespace.
+[32m+[m[32m        <h2>Let’s discuss your land or development requirement.</h2>[m[41m[m
+about.html:155: trailing whitespace.
+[32m+[m[32m        <div class="about-cta-actions">[m[41m[m
+about.html:156: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-gold" href="contact.html">Contact our team</a>[m[41m[m
+about.html:157: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-outline-light" href="assets/company-profile.pdf" download>Download company profile</a>[m[41m[m
+about.html:158: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+about.html:159: trailing whitespace.
+[32m+[m[32m      </div>[m[41m[m
+about.html:160: trailing whitespace.
+[32m+[m[32m    </section>[m[41m[m
+about.html:161: trailing whitespace.
+[32m+[m[41m[m
+about.html:162: trailing whitespace.
+[32m+[m[32m    <section class="section leadership-section">[m[41m[m
+about.html:163: trailing whitespace.
+[32m+[m[32m      <div class="container">[m[41m[m
+about.html:164: trailing whitespace.
+[32m+[m[32m        <header class="section-head">[m[41m[m
+about.html:165: trailing whitespace.
+[32m+[m[32m          <p class="eyebrow">Leadership</p>[m[41m[m
+about.html:166: trailing whitespace.
+[32m+[m[32m          <h2>Meet Our Leadership</h2>[m[41m[m
+about.html:167: trailing whitespace.
+[32m+[m[32m        </header>[m[41m[m
+about.html:168: trailing whitespace.
+[32m+[m[32m        <div class="leadership-card">[m[41m[m
+about.html:169: trailing whitespace.
+[32m+[m[32m          <figure class="leadership-photo-frame">[m[41m[m
+about.html:170: trailing whitespace.
+[32m+[m[32m            <img class="leadership-photo" src="assets/images/founder-photo.png" alt="N. Antony, Founder and Managing Director of Karam Land Promoters" width="1122" height="1402" loading="lazy" />[m[41m[m
+about.html:171: trailing whitespace.
+[32m+[m[32m          </figure>[m[41m[m
+about.html:172: trailing whitespace.
+[32m+[m[32m          <div class="leadership-copy">[m[41m[m
+about.html:173: trailing whitespace.
+[32m+[m[32m            <p class="eyebrow">Karam Land Promoters</p>[m[41m[m
+about.html:174: trailing whitespace.
+[32m+[m[32m            <h3>N. Antony</h3>[m[41m[m
+about.html:175: trailing whitespace.
+[32m+[m[32m            <p class="leadership-title">Founder &amp; Managing Director</p>[m[41m[m
+about.html:176: trailing whitespace.
+[32m+[m[32m            <span class="leadership-company">Karam Land Promoters</span>[m[41m[m
+about.html:177: trailing whitespace.
+[32m+[m[32m          </div>[m[41m[m
+about.html:178: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+about.html:179: trailing whitespace.
+[32m+[m[32m      </div>[m[41m[m
+about.html:180: trailing whitespace.
+[32m+[m[32m    </section>[m[41m[m
+about.html:201: trailing whitespace.
+[32m+[m[32m        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>[m[41m[m
+careers.html:6: trailing whitespace.
+[32m+[m[32m  <meta name="description" content="View career opportunities with Karam Land Promoters in land development and renewable energy." />[m[41m[m
+careers.html:8: trailing whitespace.
+[32m+[m[32m  <link rel="canonical" href="https://karamlandpromoters.in/careers.html" />[m[41m[m
+careers.html:11: trailing whitespace.
+[32m+[m[32m  <meta property="og:url" content="https://karamlandpromoters.in/careers.html" />[m[41m[m
+careers.html:14: trailing whitespace.
+[32m+[m[32m  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+careers.html:18: trailing whitespace.
+[32m+[m[32m  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+careers.html:25: trailing whitespace.
+[32m+[m[32m<body class="careers-page">[m[41m[m
+careers.html:32: trailing whitespace.
+[32m+[m[32m          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>[m[41m[m
+careers.html:40: trailing whitespace.
+[32m+[m[32m        <a href="services.html">Services</a>[m[41m[m
+careers.html:41: trailing whitespace.
+[32m+[m[32m        <a href="index.html#process">Our Process</a>[m[41m[m
+careers.html:42: trailing whitespace.
+[32m+[m[32m        <a href="contact.html">Contact Us</a>[m[41m[m
+careers.html:43: trailing whitespace.
+[32m+[m[32m        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>[m[41m[m
+careers.html:132: trailing whitespace.
+[32m+[m[32m        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>[m[41m[m
+contact.html:6: trailing whitespace.
+[32m+[m[32m  <meta name="description" content="Contact Karam Land Promoters in Arakkonam, Tamil Nadu, to discuss land, solar, wind, or farmhouse project work." />[m[41m[m
+contact.html:7: trailing whitespace.
+[32m+[m[32m  <title>Contact | Karam Land Promoters</title>[m[41m[m
+contact.html:8: trailing whitespace.
+[32m+[m[32m  <link rel="canonical" href="https://karamlandpromoters.in/contact.html" />[m[41m[m
+contact.html:11: trailing whitespace.
+[32m+[m[32m  <meta property="og:url" content="https://karamlandpromoters.in/contact.html" />[m[41m[m
+contact.html:14: trailing whitespace.
+[32m+[m[32m  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+contact.html:18: trailing whitespace.
+[32m+[m[32m  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+contact.html:25: trailing whitespace.
+[32m+[m[32m<body class="contact-page">[m[41m[m
+contact.html:32: trailing whitespace.
+[32m+[m[32m          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>[m[41m[m
+contact.html:40: trailing whitespace.
+[32m+[m[32m        <a href="services.html">Services</a>[m[41m[m
+contact.html:41: trailing whitespace.
+[32m+[m[32m        <a href="index.html#process">Our Process</a>[m[41m[m
+contact.html:42: trailing whitespace.
+[32m+[m[32m        <a href="contact.html" class="active" aria-current="page">Contact Us</a>[m[41m[m
+contact.html:43: trailing whitespace.
+[32m+[m[32m        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>[m[41m[m
+contact.html:63: trailing whitespace.
+[32m+[m[32m            4th Street, Jaya Nagar,<br />[m[41m[m
+contact.html:98: trailing whitespace.
+[32m+[m[32m            <p class="form-section-label">Land requirement details <span>(optional)</span></p>[m[41m[m
+contact.html:99: trailing whitespace.
+[32m+[m[32m            <div class="form-row">[m[41m[m
+contact.html:100: trailing whitespace.
+[32m+[m[32m              <div>[m[41m[m
+contact.html:101: trailing whitespace.
+[32m+[m[32m                <label for="land-area">Approximate land area (acres)</label>[m[41m[m
+contact.html:102: trailing whitespace.
+[32m+[m[32m                <input type="number" id="land-area" name="land_area" min="0" step="0.1" inputmode="decimal" placeholder="If known" />[m[41m[m
+contact.html:103: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+contact.html:104: trailing whitespace.
+[32m+[m[32m              <div>[m[41m[m
+contact.html:105: trailing whitespace.
+[32m+[m[32m                <label for="preferred-region">Preferred location or region</label>[m[41m[m
+contact.html:106: trailing whitespace.
+[32m+[m[32m                <input type="text" id="preferred-region" name="preferred_region" autocomplete="address-level2" placeholder="Town, district, or corridor" />[m[41m[m
+contact.html:107: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+contact.html:108: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+contact.html:109: trailing whitespace.
+[32m+[m[32m            <label for="project-timeline">Expected timeframe</label>[m[41m[m
+contact.html:110: trailing whitespace.
+[32m+[m[32m            <select id="project-timeline" name="project_timeline">[m[41m[m
+contact.html:111: trailing whitespace.
+[32m+[m[32m              <option value="">Not specified</option>[m[41m[m
+contact.html:112: trailing whitespace.
+[32m+[m[32m              <option value="0-3 months">Within 3 months</option>[m[41m[m
+contact.html:113: trailing whitespace.
+[32m+[m[32m              <option value="3-6 months">3–6 months</option>[m[41m[m
+contact.html:114: trailing whitespace.
+[32m+[m[32m              <option value="6+ months">6+ months</option>[m[41m[m
+contact.html:115: trailing whitespace.
+[32m+[m[32m              <option value="Flexible">Flexible</option>[m[41m[m
+contact.html:116: trailing whitespace.
+[32m+[m[32m            </select>[m[41m[m
+contact.html:195: trailing whitespace.
+[32m+[m[32m        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>[m[41m[m
+index.html:8: trailing whitespace.
+[32m+[m[32m  <link rel="canonical" href="https://karamlandpromoters.in/" />[m[41m[m
+index.html:11: trailing whitespace.
+[32m+[m[32m  <meta property="og:url" content="https://karamlandpromoters.in/" />[m[41m[m
+index.html:14: trailing whitespace.
+[32m+[m[32m  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+index.html:18: trailing whitespace.
+[32m+[m[32m  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+index.html:25: trailing whitespace.
+[32m+[m[32m<body class="home-page">[m[41m[m
+index.html:37: trailing whitespace.
+[32m+[m[32m          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>[m[41m[m
+index.html:44: trailing whitespace.
+[32m+[m[32m        <a href="index.html#top" class="active" aria-current="page">Home</a>[m[41m[m
+index.html:47: trailing whitespace.
+[32m+[m[32m        <a href="services.html">Services</a>[m[41m[m
+index.html:48: trailing whitespace.
+[32m+[m[32m        <a href="#process">Our Process</a>[m[41m[m
+index.html:49: trailing whitespace.
+[32m+[m[32m        <a href="contact.html">Contact Us</a>[m[41m[m
+index.html:50: trailing whitespace.
+[32m+[m[32m        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>[m[41m[m
+index.html:68: trailing whitespace.
+[32m+[m[32m        <h1 class="hero-heading">Providing Land,<br /><span class="accent">Powering Clean Energy</span><br />&amp; Creating Future Spaces.</h1>[m[41m[m
+index.html:71: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-gold" href="services.html">Explore Our Services<span class="btn-arrow">→</span></a>[m[41m[m
+index.html:72: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-outline-light" href="projects.html">View Our Projects</a>[m[41m[m
+index.html:73: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+index.html:74: trailing whitespace.
+[32m+[m[32m      </div>[m[41m[m
+index.html:75: trailing whitespace.
+[32m+[m[32m      <div class="hero-stats-bar">[m[41m[m
+index.html:76: trailing whitespace.
+[32m+[m[32m        <div class="container hero-stats">[m[41m[m
+index.html:77: trailing whitespace.
+[32m+[m[32m          <div><strong>15+</strong><span>Years Experience</span></div>[m[41m[m
+index.html:78: trailing whitespace.
+[32m+[m[32m          <div><strong>50MW+</strong><span>Clean Energy Pipeline</span></div>[m[41m[m
+index.html:79: trailing whitespace.
+[32m+[m[32m          <div><strong>200+</strong><span>Acres Promoted</span></div>[m[41m[m
+index.html:99: trailing whitespace.
+[32m+[m[32m    <section class="section home-intro">[m[41m[m
+index.html:100: trailing whitespace.
+[32m+[m[32m      <div class="container intro-grid">[m[41m[m
+index.html:101: trailing whitespace.
+[32m+[m[32m        <div class="intro-copy">[m[41m[m
+index.html:102: trailing whitespace.
+[32m+[m[32m          <p class="eyebrow">Karam Land Promoters</p>[m[41m[m
+index.html:103: trailing whitespace.
+[32m+[m[32m          <h2>Land opportunities, prepared with care.</h2>[m[41m[m
+index.html:104: trailing whitespace.
+[32m+[m[32m          <p>Karam Land Promoters identifies and aggregates land, completes documentation, and hands over ready sites — then carries out solar, wind, and farmhouse project work for clients, investors, landowners, and EPC partners.</p>[m[41m[m
+index.html:105: trailing whitespace.
+[32m+[m[32m          <div class="home-intro-actions">[m[41m[m
+index.html:106: trailing whitespace.
+[32m+[m[32m            <a class="btn btn-navy" href="about.html">About the company</a>[m[41m[m
+index.html:107: trailing whitespace.
+[32m+[m[32m            <a class="link-gold" href="assets/company-profile.pdf" download>Download company profile PDF</a>[m[41m[m
+index.html:108: trailing whitespace.
+[32m+[m[32m          </div>[m[41m[m
+index.html:109: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+index.html:110: trailing whitespace.
+[32m+[m[32m        <img class="intro-image" src="assets/images/farm-2.jpg" alt="Open land and green landscape" width="800" height="600" loading="lazy" />[m[41m[m
+index.html:111: trailing whitespace.
+[32m+[m[32m      </div>[m[41m[m
+index.html:112: trailing whitespace.
+[32m+[m[32m    </section>[m[41m[m
+index.html:113: trailing whitespace.
+[32m+[m[41m[m
+index.html:191: trailing whitespace.
+[32m+[m[32m    <section class="section section-dark" id="process">[m[41m[m
+index.html:225: trailing whitespace.
+[32m+[m[32m        <div class="home-final-actions">[m[41m[m
+index.html:226: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-gold" href="contact.html">Talk to us today</a>[m[41m[m
+index.html:227: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-outline-light" href="assets/company-profile.pdf" download>Download Company Profile</a>[m[41m[m
+index.html:228: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+index.html:252: trailing whitespace.
+[32m+[m[32m        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>[m[41m[m
+projects.html:6: trailing whitespace.
+[32m+[m[32m  <meta name="description" content="Explore Karam Land Promoters’ solar, wind, and farmhouse project portfolio in Tamil Nadu." />[m[41m[m
+projects.html:7: trailing whitespace.
+[32m+[m[32m  <title>Projects | Karam Land Promoters</title>[m[41m[m
+projects.html:8: trailing whitespace.
+[32m+[m[32m  <link rel="canonical" href="https://karamlandpromoters.in/projects.html" />[m[41m[m
+projects.html:11: trailing whitespace.
+[32m+[m[32m  <meta property="og:url" content="https://karamlandpromoters.in/projects.html" />[m[41m[m
+projects.html:14: trailing whitespace.
+[32m+[m[32m  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+projects.html:18: trailing whitespace.
+[32m+[m[32m  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+projects.html:25: trailing whitespace.
+[32m+[m[32m<body class="projects-page">[m[41m[m
+projects.html:32: trailing whitespace.
+[32m+[m[32m          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>[m[41m[m
+projects.html:39: trailing whitespace.
+[32m+[m[32m        <a href="projects.html" class="active" aria-current="page">Projects</a>[m[41m[m
+projects.html:41: trailing whitespace.
+[32m+[m[32m        <a href="index.html#process">Our Process</a>[m[41m[m
+projects.html:42: trailing whitespace.
+[32m+[m[32m        <a href="contact.html">Contact Us</a>[m[41m[m
+projects.html:43: trailing whitespace.
+[32m+[m[32m        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>[m[41m[m
+projects.html:62: trailing whitespace.
+[32m+[m[32m          <button type="button" class="filter-btn" data-filter="land">Land</button>[m[41m[m
+projects.html:68: trailing whitespace.
+[32m+[m[32m        <section class="project-locator" aria-labelledby="project-locator-title">[m[41m[m
+projects.html:69: trailing whitespace.
+[32m+[m[32m          <div class="project-locator-copy">[m[41m[m
+projects.html:70: trailing whitespace.
+[32m+[m[32m            <p class="eyebrow">Regional map</p>[m[41m[m
+projects.html:71: trailing whitespace.
+[32m+[m[32m            <h2 id="project-locator-title">Explore named project areas</h2>[m[41m[m
+projects.html:72: trailing whitespace.
+[32m+[m[32m            <p>Map results are regional searches based on locations stated in the current project descriptions, not exact parcel pins.</p>[m[41m[m
+projects.html:73: trailing whitespace.
+[32m+[m[32m          </div>[m[41m[m
+projects.html:74: trailing whitespace.
+[32m+[m[32m          <div class="project-locator-controls">[m[41m[m
+projects.html:75: trailing whitespace.
+[32m+[m[32m            <label for="project-area">Select a named area</label>[m[41m[m
+projects.html:76: trailing whitespace.
+[32m+[m[32m            <select id="project-area">[m[41m[m
+projects.html:77: trailing whitespace.
+[32m+[m[32m              <option value="">Choose an area</option>[m[41m[m
+projects.html:78: trailing whitespace.
+[32m+[m[32m              <option value="Arakkonam, Tamil Nadu">Arakkonam</option>[m[41m[m
+projects.html:79: trailing whitespace.
+[32m+[m[32m              <option value="Vadamambakkam, Tamil Nadu">Vadamambakkam</option>[m[41m[m
+projects.html:80: trailing whitespace.
+[32m+[m[32m              <option value="Mangammapettai, Tamil Nadu">Mangammapettai</option>[m[41m[m
+projects.html:81: trailing whitespace.
+[32m+[m[32m            </select>[m[41m[m
+projects.html:82: trailing whitespace.
+[32m+[m[32m          </div>[m[41m[m
+projects.html:83: trailing whitespace.
+[32m+[m[32m          <p class="project-map-empty" id="project-map-empty">Choose an area to view its regional map.</p>[m[41m[m
+projects.html:84: trailing whitespace.
+[32m+[m[32m          <iframe class="project-region-map" id="project-region-map" title="Regional project map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>[m[41m[m
+projects.html:85: trailing whitespace.
+[32m+[m[32m        </section>[m[41m[m
+projects.html:86: trailing whitespace.
+[32m+[m[41m[m
+projects.html:88: trailing whitespace.
+[32m+[m[32m          <article class="project-card" data-category="land solar">[m[41m[m
+projects.html:89: trailing whitespace.
+[32m+[m[32m            <div class="project-media">[m[41m[m
+projects.html:90: trailing whitespace.
+[32m+[m[32m              <img class="thumb" src="assets/images/solar-1.jpg" alt="Solar panels at a ground-mount site" width="600" height="400" loading="lazy" />[m[41m[m
+projects.html:92: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+projects.html:93: trailing whitespace.
+[32m+[m[32m            <div class="body">[m[41m[m
+projects.html:95: trailing whitespace.
+[32m+[m[32m              <ul class="project-meta">[m[41m[m
+projects.html:96: trailing whitespace.
+[32m+[m[32m                <li><span>Location</span><strong>Near Arakkonam</strong></li>[m[41m[m
+projects.html:97: trailing whitespace.
+[32m+[m[32m                <li><span>Capacity</span><strong>25 MW</strong></li>[m[41m[m
+projects.html:98: trailing whitespace.
+[32m+[m[32m              </ul>[m[41m[m
+projects.html:99: trailing whitespace.
+[32m+[m[32m              <details class="project-details">[m[41m[m
+projects.html:100: trailing whitespace.
+[32m+[m[32m                <summary>View Details</summary>[m[41m[m
+projects.html:101: trailing whitespace.
+[32m+[m[32m                <p>25 MW ground-mount — land aggregation &amp; evacuation planning near Arakkonam.</p>[m[41m[m
+projects.html:102: trailing whitespace.
+[32m+[m[32m              </details>[m[41m[m
+projects.html:103: trailing whitespace.
+[32m+[m[32m              <div class="project-card-actions">[m[41m[m
+projects.html:104: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-view" href="project.html?project=arakkonam-solar-belt">View Project</a>[m[41m[m
+projects.html:105: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-enquire" href="contact.html?project=arakkonam-solar-belt">Enquire</a>[m[41m[m
+projects.html:106: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+projects.html:109: trailing whitespace.
+[32m+[m[32m          <article class="project-card" data-category="land solar">[m[41m[m
+projects.html:110: trailing whitespace.
+[32m+[m[32m            <div class="project-media">[m[41m[m
+projects.html:111: trailing whitespace.
+[32m+[m[32m              <img class="thumb" src="assets/images/solar-2.jpg" alt="Solar installation at a distributed site" width="600" height="400" loading="lazy" />[m[41m[m
+projects.html:113: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+projects.html:114: trailing whitespace.
+[32m+[m[32m            <div class="body">[m[41m[m
+projects.html:116: trailing whitespace.
+[32m+[m[32m              <ul class="project-meta">[m[41m[m
+projects.html:117: trailing whitespace.
+[32m+[m[32m                <li><span>Location</span><strong>Vadamambakkam</strong></li>[m[41m[m
+projects.html:118: trailing whitespace.
+[32m+[m[32m                <li><span>Capacity</span><strong>5 MW</strong></li>[m[41m[m
+projects.html:119: trailing whitespace.
+[32m+[m[32m              </ul>[m[41m[m
+projects.html:120: trailing whitespace.
+[32m+[m[32m              <details class="project-details">[m[41m[m
+projects.html:121: trailing whitespace.
+[32m+[m[32m                <summary>View Details</summary>[m[41m[m
+projects.html:122: trailing whitespace.
+[32m+[m[32m                <p>5 MW distributed site with structured land parcels for local IPP.</p>[m[41m[m
+projects.html:123: trailing whitespace.
+[32m+[m[32m              </details>[m[41m[m
+projects.html:124: trailing whitespace.
+[32m+[m[32m              <div class="project-card-actions">[m[41m[m
+projects.html:125: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-view" href="project.html?project=vadamambakkam-solar-parcel">View Project</a>[m[41m[m
+projects.html:126: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-enquire" href="contact.html?project=vadamambakkam-solar-parcel">Enquire</a>[m[41m[m
+projects.html:127: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+projects.html:130: trailing whitespace.
+[32m+[m[32m          <article class="project-card" data-category="land wind">[m[41m[m
+projects.html:131: trailing whitespace.
+[32m+[m[32m            <div class="project-media">[m[41m[m
+projects.html:132: trailing whitespace.
+[32m+[m[32m              <img class="thumb" src="assets/images/wind-3.jpg" alt="Wind turbines in an open coastal landscape" width="600" height="400" loading="lazy" />[m[41m[m
+projects.html:134: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+projects.html:135: trailing whitespace.
+[32m+[m[32m            <div class="body">[m[41m[m
+projects.html:137: trailing whitespace.
+[32m+[m[32m              <ul class="project-meta">[m[41m[m
+projects.html:138: trailing whitespace.
+[32m+[m[32m                <li><span>Location</span><strong>Coastal corridor</strong></li>[m[41m[m
+projects.html:139: trailing whitespace.
+[32m+[m[32m              </ul>[m[41m[m
+projects.html:140: trailing whitespace.
+[32m+[m[32m              <details class="project-details">[m[41m[m
+projects.html:141: trailing whitespace.
+[32m+[m[32m                <summary>View Details</summary>[m[41m[m
+projects.html:142: trailing whitespace.
+[32m+[m[32m                <p>Multi-turbine land block with access road &amp; clearance support.</p>[m[41m[m
+projects.html:143: trailing whitespace.
+[32m+[m[32m              </details>[m[41m[m
+projects.html:144: trailing whitespace.
+[32m+[m[32m              <div class="project-card-actions">[m[41m[m
+projects.html:145: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-view" href="project.html?project=coastal-wind-corridor">View Project</a>[m[41m[m
+projects.html:146: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-enquire" href="contact.html?project=coastal-wind-corridor">Enquire</a>[m[41m[m
+projects.html:147: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+projects.html:150: trailing whitespace.
+[32m+[m[32m          <article class="project-card" data-category="land wind">[m[41m[m
+projects.html:151: trailing whitespace.
+[32m+[m[32m            <div class="project-media">[m[41m[m
+projects.html:152: trailing whitespace.
+[32m+[m[32m              <img class="thumb" src="assets/images/wind-2.jpg" alt="Wind turbine on a highland ridge" width="600" height="400" loading="lazy" />[m[41m[m
+projects.html:154: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+projects.html:155: trailing whitespace.
+[32m+[m[32m            <div class="body">[m[41m[m
+projects.html:157: trailing whitespace.
+[32m+[m[32m              <ul class="project-meta">[m[41m[m
+projects.html:158: trailing whitespace.
+[32m+[m[32m                <li><span>Project scale</span><strong>12 turbine slots</strong></li>[m[41m[m
+projects.html:159: trailing whitespace.
+[32m+[m[32m              </ul>[m[41m[m
+projects.html:160: trailing whitespace.
+[32m+[m[32m              <details class="project-details">[m[41m[m
+projects.html:161: trailing whitespace.
+[32m+[m[32m                <summary>View Details</summary>[m[41m[m
+projects.html:162: trailing whitespace.
+[32m+[m[32m                <p>Phase-wise land promotion for 12 turbine slots.</p>[m[41m[m
+projects.html:163: trailing whitespace.
+[32m+[m[32m              </details>[m[41m[m
+projects.html:164: trailing whitespace.
+[32m+[m[32m              <div class="project-card-actions">[m[41m[m
+projects.html:165: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-view" href="project.html?project=highland-wind-ridge">View Project</a>[m[41m[m
+projects.html:166: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-enquire" href="contact.html?project=highland-wind-ridge">Enquire</a>[m[41m[m
+projects.html:167: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+projects.html:170: trailing whitespace.
+[32m+[m[32m          <article class="project-card" data-category="land farmhouse">[m[41m[m
+projects.html:171: trailing whitespace.
+[32m+[m[32m            <div class="project-media">[m[41m[m
+projects.html:172: trailing whitespace.
+[32m+[m[32m              <img class="thumb" src="assets/images/farm-1.jpg" alt="Green landscaped farmhouse plots" width="600" height="400" loading="lazy" />[m[41m[m
+projects.html:174: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+projects.html:175: trailing whitespace.
+[32m+[m[32m            <div class="body">[m[41m[m
+projects.html:177: trailing whitespace.
+[32m+[m[32m              <details class="project-details">[m[41m[m
+projects.html:178: trailing whitespace.
+[32m+[m[32m                <summary>View Details</summary>[m[41m[m
+projects.html:179: trailing whitespace.
+[32m+[m[32m                <p>Gated farmhouse plots with clubhouse zone and landscaped entry.</p>[m[41m[m
+projects.html:180: trailing whitespace.
+[32m+[m[32m              </details>[m[41m[m
+projects.html:181: trailing whitespace.
+[32m+[m[32m              <div class="project-card-actions">[m[41m[m
+projects.html:182: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-view" href="project.html?project=green-haven-estates">View Project</a>[m[41m[m
+projects.html:183: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-enquire" href="contact.html?project=green-haven-estates">Enquire</a>[m[41m[m
+projects.html:184: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+projects.html:187: trailing whitespace.
+[32m+[m[32m          <article class="project-card" data-category="land farmhouse">[m[41m[m
+projects.html:188: trailing whitespace.
+[32m+[m[32m            <div class="project-media">[m[41m[m
+projects.html:189: trailing whitespace.
+[32m+[m[32m              <img class="thumb" src="assets/images/farm-2.jpg" alt="Farmhouse villas near Mangammapettai" width="600" height="400" loading="lazy" />[m[41m[m
+projects.html:191: trailing whitespace.
+[32m+[m[32m            </div>[m[41m[m
+projects.html:192: trailing whitespace.
+[32m+[m[32m            <div class="body">[m[41m[m
+projects.html:194: trailing whitespace.
+[32m+[m[32m              <ul class="project-meta">[m[41m[m
+projects.html:195: trailing whitespace.
+[32m+[m[32m                <li><span>Location</span><strong>Near Mangammapettai corridor</strong></li>[m[41m[m
+projects.html:196: trailing whitespace.
+[32m+[m[32m              </ul>[m[41m[m
+projects.html:197: trailing whitespace.
+[32m+[m[32m              <details class="project-details">[m[41m[m
+projects.html:198: trailing whitespace.
+[32m+[m[32m                <summary>View Details</summary>[m[41m[m
+projects.html:199: trailing whitespace.
+[32m+[m[32m                <p>Premium weekend villa plots near Mangammapettai corridor.</p>[m[41m[m
+projects.html:200: trailing whitespace.
+[32m+[m[32m              </details>[m[41m[m
+projects.html:201: trailing whitespace.
+[32m+[m[32m              <div class="project-card-actions">[m[41m[m
+projects.html:202: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-view" href="project.html?project=jayanagar-farm-villas">View Project</a>[m[41m[m
+projects.html:203: trailing whitespace.
+[32m+[m[32m                <a class="btn btn-navy project-enquire" href="contact.html?project=jayanagar-farm-villas">Enquire</a>[m[41m[m
+projects.html:204: trailing whitespace.
+[32m+[m[32m              </div>[m[41m[m
+projects.html:208: trailing whitespace.
+[32m+[m[32m        <div class="projects-cta">[m[41m[m
+projects.html:209: trailing whitespace.
+[32m+[m[32m          <p>For details about a project, contact our team.</p>[m[41m[m
+projects.html:210: trailing whitespace.
+[32m+[m[32m          <a class="btn btn-navy" href="contact.html">Enquire about projects</a>[m[41m[m
+projects.html:211: trailing whitespace.
+[32m+[m[32m        </div>[m[41m[m
+projects.html:235: trailing whitespace.
+[32m+[m[32m        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>[m[41m[m
+services.html:6: trailing whitespace.
+[32m+[m[32m  <meta name="description" content="Explore Karam Land Promoters’ land sourcing, solar, wind, and farmhouse development services." />[m[41m[m
+services.html:7: trailing whitespace.
+[32m+[m[32m  <title>Services | Karam Land Promoters</title>[m[41m[m
+services.html:8: trailing whitespace.
+[32m+[m[32m  <link rel="canonical" href="https://karamlandpromoters.in/services.html" />[m[41m[m
+services.html:11: trailing whitespace.
+[32m+[m[32m  <meta property="og:url" content="https://karamlandpromoters.in/services.html" />[m[41m[m
+services.html:14: trailing whitespace.
+[32m+[m[32m  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+services.html:18: trailing whitespace.
+[32m+[m[32m  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />[m[41m[m
+services.html:25: trailing whitespace.
+[32m+[m[32m<body class="services-page">[m[41m[m
+services.html:32: trailing whitespace.
+[32m+[m[32m          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>[m[41m[m
+services.html:40: trailing whitespace.
+[32m+[m[32m        <a href="services.html" class="active" aria-current="page">Services</a>[m[41m[m
+services.html:41: trailing whitespace.
+[32m+[m[32m        <a href="index.html#process">Our Process</a>[m[41m[m
+services.html:42: trailing whitespace.
+[32m+[m[32m        <a href="contact.html">Contact Us</a>[m[41m[m
+services.html:43: trailing whitespace.
+[32m+[m[32m        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>[m[41m[m
+services.html:140: trailing whitespace.
+[32m+[m[32m        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>[m[41m[m

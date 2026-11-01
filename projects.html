@@ -3,45 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Land Projects in Tamil Nadu | Karam Land Promoters</title>
-  <meta name="description" content="Explore land, solar, wind, and farmhouse development projects by Karam Land Promoters across Tamil Nadu." />
-
-<link rel="canonical" href="https://www.karamlandpromoters.in/projects.html" />
-
-<meta name="robots" content="index, follow" />
+  <meta name="description" content="Explore Karam Land Promoters’ solar, wind, and farmhouse project portfolio in Tamil Nadu." />
+  <title>Projects | Karam Land Promoters</title>
+  <link rel="canonical" href="https://karamlandpromoters.in/projects.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Karam Land Promoters" />
+  <meta property="og:url" content="https://karamlandpromoters.in/projects.html" />
   <meta property="og:title" content="Projects | Karam Land Promoters" />
   <meta property="og:description" content="Representative solar, wind, and farmhouse developments across our pipeline and completed portfolio in Tamil Nadu." />
-  <meta property="og:image" content="assets/logo.png" />
+  <meta property="og:image" content="https://karamlandpromoters.in/assets/logo.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Projects | Karam Land Promoters" />
   <meta name="twitter:description" content="Representative solar, wind, and farmhouse developments in Tamil Nadu." />
-  <meta name="twitter:image" content="assets/logo.png" />
+  <meta name="twitter:image" content="https://karamlandpromoters.in/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body class="projects-page">
   <header class="site-header">
     <div class="header-inner container">
       <a class="brand" href="index.html">
         <img src="assets/logo.png" alt="Karam Land Promoters" class="brand-logo" width="52" height="52" />
         <span class="brand-text">
           <span class="brand-name">Karam Land Promoters</span>
-          <span class="brand-tag">Land · Solar · Wind · Farm Work</span>
+          <span class="brand-tag">LAND • SOLAR • WIND • FARMHOUSE</span>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="main-nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="about.html">About Us</a>
+        <a href="projects.html" class="active" aria-current="page">Projects</a>
         <a href="services.html">Services</a>
-        <a href="projects.html" class="active">Projects</a>
-        <a href="careers.html">Careers</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html#process">Our Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>
       </nav>
       <a class="btn btn-gold header-cta" href="contact.html">Get a Quote</a>
     </div>
@@ -60,60 +59,155 @@
       <div class="container">
         <div class="projects-filter">
           <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="land">Land</button>
           <button type="button" class="filter-btn" data-filter="solar">Solar</button>
           <button type="button" class="filter-btn" data-filter="wind">Wind</button>
           <button type="button" class="filter-btn" data-filter="farmhouse">Farmhouse</button>
         </div>
 
+        <section class="project-locator" aria-labelledby="project-locator-title">
+          <div class="project-locator-copy">
+            <p class="eyebrow">Regional map</p>
+            <h2 id="project-locator-title">Explore named project areas</h2>
+            <p>Map results are regional searches based on locations stated in the current project descriptions, not exact parcel pins.</p>
+          </div>
+          <div class="project-locator-controls">
+            <label for="project-area">Select a named area</label>
+            <select id="project-area">
+              <option value="">Choose an area</option>
+              <option value="Arakkonam, Tamil Nadu">Arakkonam</option>
+              <option value="Vadamambakkam, Tamil Nadu">Vadamambakkam</option>
+              <option value="Mangammapettai, Tamil Nadu">Mangammapettai</option>
+            </select>
+          </div>
+          <p class="project-map-empty" id="project-map-empty">Choose an area to view its regional map.</p>
+          <iframe class="project-region-map" id="project-region-map" title="Regional project map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+        </section>
+
         <div class="projects-grid">
-          <article class="project-card" data-category="solar">
-            <img class="thumb" src="assets/images/solar-1.jpg" alt="Arakkonam Solar Belt" width="600" height="400" loading="lazy" />
-            <div class="body">
+          <article class="project-card" data-category="land solar">
+            <div class="project-media">
+              <img class="thumb" src="assets/images/solar-1.jpg" alt="Solar panels at a ground-mount site" width="600" height="400" loading="lazy" />
               <span class="badge">Solar</span>
+            </div>
+            <div class="body">
               <h3>Arakkonam Solar Belt</h3>
-              <p>25 MW ground-mount — land aggregation &amp; evacuation planning near Arakkonam.</p>
+              <ul class="project-meta">
+                <li><span>Location</span><strong>Near Arakkonam</strong></li>
+                <li><span>Capacity</span><strong>25 MW</strong></li>
+              </ul>
+              <details class="project-details">
+                <summary>View Details</summary>
+                <p>25 MW ground-mount — land aggregation &amp; evacuation planning near Arakkonam.</p>
+              </details>
+              <div class="project-card-actions">
+                <a class="btn btn-navy project-view" href="project.html?project=arakkonam-solar-belt">View Project</a>
+                <a class="btn btn-navy project-enquire" href="contact.html?project=arakkonam-solar-belt">Enquire</a>
+              </div>
             </div>
           </article>
-          <article class="project-card" data-category="solar">
-            <img class="thumb" src="assets/images/solar-2.jpg" alt="Vadamambakkam solar parcel" width="600" height="400" loading="lazy" />
-            <div class="body">
+          <article class="project-card" data-category="land solar">
+            <div class="project-media">
+              <img class="thumb" src="assets/images/solar-2.jpg" alt="Solar installation at a distributed site" width="600" height="400" loading="lazy" />
               <span class="badge">Solar</span>
+            </div>
+            <div class="body">
               <h3>Vadamambakkam Solar Parcel</h3>
-              <p>5 MW distributed site with structured land parcels for local IPP.</p>
+              <ul class="project-meta">
+                <li><span>Location</span><strong>Vadamambakkam</strong></li>
+                <li><span>Capacity</span><strong>5 MW</strong></li>
+              </ul>
+              <details class="project-details">
+                <summary>View Details</summary>
+                <p>5 MW distributed site with structured land parcels for local IPP.</p>
+              </details>
+              <div class="project-card-actions">
+                <a class="btn btn-navy project-view" href="project.html?project=vadamambakkam-solar-parcel">View Project</a>
+                <a class="btn btn-navy project-enquire" href="contact.html?project=vadamambakkam-solar-parcel">Enquire</a>
+              </div>
             </div>
           </article>
-          <article class="project-card" data-category="wind">
-            <img class="thumb" src="assets/images/wind-3.jpg" alt="Coastal wind corridor" width="600" height="400" loading="lazy" />
-            <div class="body">
+          <article class="project-card" data-category="land wind">
+            <div class="project-media">
+              <img class="thumb" src="assets/images/wind-3.jpg" alt="Wind turbines in an open coastal landscape" width="600" height="400" loading="lazy" />
               <span class="badge">Wind</span>
+            </div>
+            <div class="body">
               <h3>Coastal Wind Corridor</h3>
-              <p>Multi-turbine land block with access road &amp; clearance support.</p>
+              <ul class="project-meta">
+                <li><span>Location</span><strong>Coastal corridor</strong></li>
+              </ul>
+              <details class="project-details">
+                <summary>View Details</summary>
+                <p>Multi-turbine land block with access road &amp; clearance support.</p>
+              </details>
+              <div class="project-card-actions">
+                <a class="btn btn-navy project-view" href="project.html?project=coastal-wind-corridor">View Project</a>
+                <a class="btn btn-navy project-enquire" href="contact.html?project=coastal-wind-corridor">Enquire</a>
+              </div>
             </div>
           </article>
-          <article class="project-card" data-category="wind">
-            <img class="thumb" src="assets/images/wind-2.jpg" alt="Highland wind ridge" width="600" height="400" loading="lazy" />
-            <div class="body">
+          <article class="project-card" data-category="land wind">
+            <div class="project-media">
+              <img class="thumb" src="assets/images/wind-2.jpg" alt="Wind turbine on a highland ridge" width="600" height="400" loading="lazy" />
               <span class="badge">Wind</span>
+            </div>
+            <div class="body">
               <h3>Highland Wind Ridge</h3>
-              <p>Phase-wise land promotion for 12 turbine slots.</p>
+              <ul class="project-meta">
+                <li><span>Project scale</span><strong>12 turbine slots</strong></li>
+              </ul>
+              <details class="project-details">
+                <summary>View Details</summary>
+                <p>Phase-wise land promotion for 12 turbine slots.</p>
+              </details>
+              <div class="project-card-actions">
+                <a class="btn btn-navy project-view" href="project.html?project=highland-wind-ridge">View Project</a>
+                <a class="btn btn-navy project-enquire" href="contact.html?project=highland-wind-ridge">Enquire</a>
+              </div>
             </div>
           </article>
-          <article class="project-card" data-category="farmhouse">
-            <img class="thumb" src="assets/images/farm-1.jpg" alt="Green Haven Estates" width="600" height="400" loading="lazy" />
-            <div class="body">
+          <article class="project-card" data-category="land farmhouse">
+            <div class="project-media">
+              <img class="thumb" src="assets/images/farm-1.jpg" alt="Green landscaped farmhouse plots" width="600" height="400" loading="lazy" />
               <span class="badge">Farmhouse</span>
+            </div>
+            <div class="body">
               <h3>Green Haven Estates</h3>
-              <p>Gated farmhouse plots with clubhouse zone and landscaped entry.</p>
+              <details class="project-details">
+                <summary>View Details</summary>
+                <p>Gated farmhouse plots with clubhouse zone and landscaped entry.</p>
+              </details>
+              <div class="project-card-actions">
+                <a class="btn btn-navy project-view" href="project.html?project=green-haven-estates">View Project</a>
+                <a class="btn btn-navy project-enquire" href="contact.html?project=green-haven-estates">Enquire</a>
+              </div>
             </div>
           </article>
-          <article class="project-card" data-category="farmhouse">
-            <img class="thumb" src="assets/images/farm-2.jpg" alt="Jayanagar farm villas" width="600" height="400" loading="lazy" />
-            <div class="body">
+          <article class="project-card" data-category="land farmhouse">
+            <div class="project-media">
+              <img class="thumb" src="assets/images/farm-2.jpg" alt="Farmhouse villas near Mangammapettai" width="600" height="400" loading="lazy" />
               <span class="badge">Farmhouse</span>
+            </div>
+            <div class="body">
               <h3>Jayanagar Farm Villas</h3>
-              <p>Premium weekend villa plots near Mangammapettai corridor.</p>
+              <ul class="project-meta">
+                <li><span>Location</span><strong>Near Mangammapettai corridor</strong></li>
+              </ul>
+              <details class="project-details">
+                <summary>View Details</summary>
+                <p>Premium weekend villa plots near Mangammapettai corridor.</p>
+              </details>
+              <div class="project-card-actions">
+                <a class="btn btn-navy project-view" href="project.html?project=jayanagar-farm-villas">View Project</a>
+                <a class="btn btn-navy project-enquire" href="contact.html?project=jayanagar-farm-villas">Enquire</a>
+              </div>
             </div>
           </article>
+        </div>
+        <div class="projects-cta">
+          <p>For details about a project, contact our team.</p>
+          <a class="btn btn-navy" href="contact.html">Enquire about projects</a>
         </div>
       </div>
     </section>
@@ -138,7 +232,7 @@
       </div>
       <div>
         <h4>Contact</h4>
-        <p>4th Street, Jayan Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>
+        <p>4th Street, Jaya Nagar,<br />Mangammapettai Village,<br />Vadamambakkam Post, Arakkonam,<br />Tamil Nadu — 631003</p>
         
       </div>
     </div>
