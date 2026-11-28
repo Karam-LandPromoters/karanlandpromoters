@@ -38,6 +38,7 @@
         <a href="about.html">About Us</a>
         <a href="projects.html">Projects</a>
         <a href="services.html">Services</a>
+        <a href="land-substation.html">Land Sub Station</a>
         <a href="index.html#process">Our Process</a>
         <a href="contact.html" class="active" aria-current="page">Contact Us</a>
         <a class="btn btn-gold nav-quote" href="contact.html">Get a Quote</a>
@@ -84,6 +85,24 @@
               <div>
                 <label for="phone">Phone</label>
                 <input type="tel" id="phone" name="phone" required autocomplete="tel" />
+              </div>
+              <div>
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" />
+              </div>
+              <div>
+                <label for="selected-project">Selected project</label>
+                <select id="selected-project" name="selected_project">
+                  <option value="">Not specified</option>
+                  <option>Substation Project 01</option>
+                  <option>Substation Project 02</option>
+                  <option>Substation Project 03</option>
+                  <option>Substation Project 04</option>
+                  <option>Substation Project 05</option>
+                  <option>Substation Project 06</option>
+                  <option>Substation Project 07</option>
+                  <option>Substation Project 08</option>
+                </select>
               </div>
             </div>
             <label for="interest">I’m interested in</label>
@@ -201,5 +220,45 @@
     </div>
   </footer>
   <script src="js/main.js"></script>
+  <script>
+    const contactForm = document.querySelector('.contact-form form');
+    const successMsg = document.querySelector('.form-success');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        const formData = new FormData(contactForm);
+        const payload = Object.fromEntries(formData.entries());
+
+        try {
+          const response = await fetch('/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+
+          if (!response.ok) {
+            throw new Error('Failed to send');
+          }
+
+          contactForm.reset();
+          contactForm.hidden = true;
+          if (successMsg) successMsg.hidden = false;
+        } catch (err) {
+          alert('Something went wrong. Please try again or call us directly.');
+          console.error(err);
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+    }
+  </script>
 </body>
 </html>
