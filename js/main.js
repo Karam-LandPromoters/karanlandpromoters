@@ -276,6 +276,7 @@
   /* Contact form: pre-fill from a Careers "Apply" link (?role=...) */
   var interestSelect = document.getElementById("interest");
   var messageField = document.getElementById("message");
+  var selectedProjectField = document.getElementById("selected-project");
   if (interestSelect && messageField) {
     var params = new URLSearchParams(window.location.search);
     var roleParam = params.get("role");
@@ -309,55 +310,31 @@
       var projectMessageLength = messageField.value.length;
       messageField.setSelectionRange(projectMessageLength, projectMessageLength);
     }
-  }
 
-  /* Contact form: build a pre-filled email to info@karamlandpromoters.in */
-  var contactForm = document.querySelector(".contact-form form");
-  if (contactForm) {
-    var CONTACT_EMAIL = "info@karamlandpromoters.in";
-    var interestLabels = {
-      land: "Land only (we provide the land)",
-      solar: "Land + solar development",
-      wind: "Land + wind development",
-      farmhouse: "Land + farmhouse development",
-      career: "Career / job application",
-      other: "Other"
-    };
-    contactForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var name = (document.getElementById("name") || {}).value || "";
-      var phone = (document.getElementById("phone") || {}).value || "";
-      var interestEl = document.getElementById("interest");
-      var interest = interestEl ? (interestLabels[interestEl.value] || interestEl.value) : "";
-      var message = (document.getElementById("message") || {}).value || "";
-      var landArea = (document.getElementById("land-area") || {}).value || "Not specified";
-      var preferredRegion = (document.getElementById("preferred-region") || {}).value || "Not specified";
-      var projectTimeline = (document.getElementById("project-timeline") || {}).value || "Not specified";
-
-      var subject = "Website inquiry — " + (name || "New lead") + " (" + interest + ")";
-      var body =
-        "Name: " + name + "\n" +
-        "Phone: " + phone + "\n" +
-        "Interested in: " + interest + "\n\n" +
-        "Approximate land area (acres): " + landArea + "\n" +
-        "Preferred location or region: " + preferredRegion + "\n" +
-        "Expected timeframe: " + projectTimeline + "\n\n" +
-        "Message:\n" + message;
-
-      var mailtoUrl =
-        "mailto:" + CONTACT_EMAIL +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-
-      window.location.href = mailtoUrl;
-
-      var successMsg = contactForm.querySelector(".form-success");
-      if (successMsg) {
-        successMsg.hidden = false;
-        successMsg.textContent = "Opening your email app to send this to us — if nothing opens, write to info@karamlandpromoters.in directly.";
-        successMsg.setAttribute("role", "status");
+    var substationProjectParam = params.get("substation_project");
+    if (substationProjectParam && selectedProjectField && substationProjectParam.length <= 120) {
+      var knownSubstationProject = Array.from(selectedProjectField.options).some(function (option) {
+        return option.value === substationProjectParam || option.textContent === substationProjectParam;
+      });
+      if (!knownSubstationProject) {
+        var newProjectOption = document.createElement("option");
+        newProjectOption.value = substationProjectParam;
+        newProjectOption.textContent = substationProjectParam;
+        selectedProjectField.appendChild(newProjectOption);
       }
-      contactForm.reset();
-    });
+      if (knownSubstationProject) {
+        selectedProjectField.value = substationProjectParam;
+      }
+      selectedProjectField.value = substationProjectParam;
+      interestSelect.value = "other";
+      messageField.value = "Substation land inquiry: " + substationProjectParam + "\n\n";
+      messageField.focus();
+      var substationMessageLength = messageField.value.length;
+      messageField.setSelectionRange(substationMessageLength, substationMessageLength);
+    }
   }
+
+  /* NOTE: the old "build a mailto link" contact form handler that used to be
+     here has been removed. contact.html now has its own script that sends
+     the form data to /api/contact (Resend) instead of opening an email app. */
 })();
