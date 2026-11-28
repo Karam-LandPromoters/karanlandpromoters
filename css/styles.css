@@ -1581,3 +1581,193 @@ h1, h2, h3, h4 { letter-spacing: 0; }
 @media (max-width: 520px) {
   .home-page .hero-copy-panel { padding: 24px; }
 }
+
+/* ==========================================================================
+   Confidential land substation portal
+   ========================================================================== */
+.land-substation-page .substation-hero {
+  min-height: 430px;
+  background-image:
+    linear-gradient(90deg, rgba(7,24,43,0.92), rgba(7,24,43,0.55)),
+    url("../assets/images/solar-3.jpg");
+}
+.land-substation-page .substation-hero h1 { max-width: none; }
+.substation-intro { max-width: 66ch; color: rgba(255,255,255,0.88); }
+.substation-section { background: linear-gradient(180deg, #F5F8FB, #EDF3F8); }
+.substation-project-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; }
+.substation-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(197,161,90,0.35);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 18px 38px -28px rgba(7,24,43,0.55);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.substation-card:hover { transform: translateY(-4px); box-shadow: 0 24px 44px -28px rgba(7,24,43,0.65); }
+.substation-card-media {
+  position: relative;
+  min-height: 190px;
+  overflow: hidden;
+  background:
+    linear-gradient(145deg, rgba(7,24,43,0.5), rgba(7,24,43,0.88)),
+    repeating-linear-gradient(0deg, transparent 0 25px, rgba(220,197,142,0.2) 26px 27px),
+    linear-gradient(120deg, #173b63, #0b1f35);
+}
+.substation-preview-art {
+  position: absolute;
+  inset: -10%;
+  opacity: 0.86;
+  filter: blur(5px);
+  transform: scale(1.06);
+  transition: filter 0.75s var(--ease), transform 0.75s var(--ease);
+  background:
+    linear-gradient(180deg, transparent 46%, rgba(5,15,28,0.72) 100%),
+    linear-gradient(90deg, transparent 12%, rgba(220,197,142,0.5) 12.5% 13%, transparent 13.5% 31%, rgba(220,197,142,0.65) 31.5% 32%, transparent 32.5% 68%, rgba(220,197,142,0.5) 68.5% 69%, transparent 69.5%),
+    repeating-linear-gradient(90deg, transparent 0 27px, rgba(220,197,142,0.42) 28px 30px, transparent 31px 58px),
+    linear-gradient(135deg, #387196 0%, #173b63 43%, #0b1f35 100%);
+}
+.substation-preview-art::before {
+  content: "";
+  position: absolute;
+  inset: 20% 5% 12%;
+  background:
+    linear-gradient(150deg, transparent 48%, rgba(220,197,142,0.55) 49% 50%, transparent 51%) 10% 0 / 25% 55%,
+    linear-gradient(30deg, transparent 48%, rgba(220,197,142,0.4) 49% 50%, transparent 51%) 60% 0 / 28% 60%,
+    repeating-linear-gradient(0deg, transparent 0 29px, rgba(255,255,255,0.12) 30px 31px);
+  background-repeat: no-repeat, no-repeat, repeat;
+}
+.preview-variant-2 .substation-preview-art { background-position: 0 0, 30% center, center, center; filter: blur(6px); }
+.preview-variant-3 .substation-preview-art { background-position: 0 0, 60% center, 15% center, center; }
+.preview-variant-4 .substation-preview-art { background-position: 0 0, 10% center, 65% center, center; filter: blur(7px); }
+.preview-variant-5 .substation-preview-art { background-position: 0 0, 75% center, 30% center, center; }
+.preview-variant-6 .substation-preview-art { background-position: 0 0, 40% center, 85% center, center; filter: blur(6px); }
+.preview-variant-7 .substation-preview-art { background-position: 0 0, 20% center, 45% center, center; }
+.preview-variant-8 .substation-preview-art { background-position: 0 0, 90% center, 70% center, center; filter: blur(7px); }
+.substation-project-photo {
+  position: absolute;
+  inset: -7px;
+  width: calc(100% + 14px);
+  height: calc(100% + 14px);
+  object-fit: cover;
+  filter: blur(7px) brightness(0.7);
+  transition: filter 0.75s var(--ease), transform 0.75s var(--ease);
+}
+.substation-card:not(.is-locked) .substation-project-photo { filter: none; transform: scale(1.02); }
+.substation-card:not(.is-locked) .substation-preview-art { filter: none; transform: scale(1); }
+.substation-card-media.photo-pending::after {
+  content: "Project photograph pending upload";
+  position: absolute;
+  inset: auto 0 0;
+  padding: 0.6rem 0.8rem;
+  color: #fff;
+  background: rgba(7,24,43,0.78);
+  font-size: 0.72rem;
+  text-align: center;
+}
+.substation-photo-lock {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(220,197,142,0.72);
+  border-radius: 50%;
+  color: var(--gold-light);
+  background: rgba(7,24,43,0.78);
+  font-size: 1.3rem;
+  backdrop-filter: blur(8px);
+}
+.substation-preview-label {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.65rem;
+  z-index: 1;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.substation-card-body { padding: 1.2rem; }
+.substation-project-name { margin: 0 0 0.8rem; color: var(--ink); font-size: 1.3rem; }
+.substation-confidential {
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid rgba(197,161,90,0.3);
+  color: var(--gold);
+  background: rgba(197,161,90,0.09);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+.substation-details-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.substation-details-table th,
+.substation-details-table td { padding: 0.55rem 0.25rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.substation-details-table th { width: 46%; color: var(--gold); font-weight: 600; }
+.substation-details-table td { color: var(--text); overflow-wrap: anywhere; }
+.substation-sample-note { margin: 0.9rem 0 0; color: var(--text-muted); font-size: 0.74rem; }
+.substation-enquire { width: 100%; margin-top: 1rem; padding: 0.75rem; }
+.substation-access-modal {
+  width: min(460px, calc(100% - 2rem));
+  max-width: none;
+  padding: 0;
+  overflow: visible;
+  border: 1px solid rgba(220,197,142,0.55);
+  border-radius: 8px;
+  color: var(--text);
+  background: transparent;
+  box-shadow: 0 28px 100px rgba(0,0,0,0.48);
+}
+.substation-access-modal::backdrop { background: rgba(7,24,43,0.82); backdrop-filter: blur(5px); }
+.substation-access-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 2.2rem;
+  border-top: 3px solid var(--gold);
+  border-radius: 8px;
+  background: #fff;
+}
+.substation-lock-icon { margin-bottom: 0.8rem; color: var(--gold); font-size: 1.8rem; text-align: center; }
+.substation-access-card .eyebrow { align-self: center; }
+.substation-access-card h2 { margin: 0 0 0.75rem; color: var(--ink); font-family: var(--font-body); font-size: 1.35rem; letter-spacing: 0.04em; text-align: center; }
+.substation-access-card > p:not(.eyebrow):not(.substation-access-error) { margin: 0 0 1.3rem; color: var(--text-muted); text-align: center; }
+.substation-access-card label { margin-bottom: 0.4rem; color: var(--text-muted); font-size: 0.85rem; }
+.substation-access-card input { width: 100%; padding: 0.85rem 0.9rem; border: 1px solid var(--line); border-radius: 3px; background: var(--paper); }
+.substation-access-card button { margin-top: 1rem; }
+.substation-access-error { margin: 0.8rem 0 0; color: #9c2c2c; font-size: 0.86rem; }
+.substation-access-card button:disabled { cursor: wait; opacity: 0.7; }
+
+@media (max-width: 980px) {
+  .substation-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .substation-project-grid { grid-template-columns: 1fr; }
+  .substation-card-media { min-height: 220px; }
+  .substation-access-card { padding: 1.5rem; }
+}
+
+/* Individual password action for each confidential Substation card */
+.substation-unlock {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.78rem 1rem;
+  cursor: pointer;
+}
+.substation-unlock:hover { filter: brightness(1.04); }
+.substation-cancel {
+  margin-top: 0.7rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: var(--text-muted);
+  background: #fff;
+  cursor: pointer;
+}
+.substation-cancel:hover { border-color: var(--gold); color: var(--ink); }
