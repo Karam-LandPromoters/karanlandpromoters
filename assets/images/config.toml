@@ -1,0 +1,4 @@
+project_id = "karam-land-promoters"
+
+[functions.substation-portal]
+verify_jwt = false
